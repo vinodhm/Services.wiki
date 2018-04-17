@@ -1,5 +1,7 @@
 Dependency management
 Added dependency management for Camel
+
+```
 <dependencyManagement>
     <dependencies>
         <!-- Camel BOM -->
@@ -12,7 +14,7 @@ Added dependency management for Camel
         </dependency>
     </dependencies>
 </dependencyManagement>
-
+```
 ...
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -34,6 +36,8 @@ Added dependency management for Camel
         </dependency>
 ...
 Added required Boot Starters for Camel and CXF integrations
+
+```xml
 <dependencies>
     <dependency>
         <groupId>org.apache.cxf</groupId>
@@ -49,18 +53,26 @@ Added required Boot Starters for Camel and CXF integrations
         <artifactId>camel-spring-boot-starter</artifactId>
     </dependency>
 </dependencies>
+```
 Upgrade eclipse compiler used by Drools
+
+```xml
 <dependency>
     <groupId>org.eclipse.jdt.core.compiler</groupId>
     <artifactId>ecj</artifactId>
     <version>4.3.1</version>
 </dependency>
+```xml
+
 Exclude outdated conflicting transient dependencies. For example, servlet api spec.
+
 <exclusion>
     <groupId>org.apache.geronimo.specs</groupId>
     <artifactId>geronimo-servlet_2.5_spec</artifactId>
 </exclusion>
+
 Analyze dependency tree, and exclude conflicting, or not used transient dependencies of proprietary libraries.
+
 <dependency>
     <groupId>com.ubs.wma.services.account-service</groupId>
     <artifactId>account-service</artifactId>
@@ -84,6 +96,8 @@ Analyze dependency tree, and exclude conflicting, or not used transient dependen
         </exclusion>
     </exclusions>
 </dependency>
+
+
 Spring Beans Changes
 Declare local DataSource beans instead of OSGI reference from ServiceMix.
 
