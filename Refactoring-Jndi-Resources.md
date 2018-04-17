@@ -1,11 +1,3 @@
-+++
-categories = ["recipes"]
-tags = ["[jndi]", "[spring]"]
-summary = "Recipe Summary"
-title = "Refactoring Jndi Resources"
-date = 2018-04-06T11:33:38-04:00
-+++
-
 Legacy J(2)EE applications tend to heavily rely on JNDI lookups to access resources such as DataSources, Properties, etc.
 
 Several options are available to replatform applications that rely on looking up resources from JNDI to run on Cloud Foundry.
