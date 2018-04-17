@@ -62,7 +62,7 @@ Upgrade eclipse compiler used by Drools
     <artifactId>ecj</artifactId>
     <version>4.3.1</version>
 </dependency>
-```xml
+```
 
 Exclude outdated conflicting transient dependencies. For example, servlet api spec.
 
