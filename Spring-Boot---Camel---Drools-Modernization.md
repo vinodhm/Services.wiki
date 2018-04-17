@@ -66,13 +66,15 @@ Upgrade eclipse compiler used by Drools
 
 Exclude outdated conflicting transient dependencies. For example, servlet api spec.
 
+```xml
 <exclusion>
     <groupId>org.apache.geronimo.specs</groupId>
     <artifactId>geronimo-servlet_2.5_spec</artifactId>
 </exclusion>
-
+```
 Analyze dependency tree, and exclude conflicting, or not used transient dependencies of proprietary libraries.
 
+```xml
 <dependency>
     <groupId>com.ubs.wma.services.account-service</groupId>
     <artifactId>account-service</artifactId>
@@ -96,7 +98,7 @@ Analyze dependency tree, and exclude conflicting, or not used transient dependen
         </exclusion>
     </exclusions>
 </dependency>
-
+```
 
 Spring Beans Changes
 Declare local DataSource beans instead of OSGI reference from ServiceMix.
