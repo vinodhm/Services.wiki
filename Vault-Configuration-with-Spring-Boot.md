@@ -1,9 +1,6 @@
 +++
-categories = ["recipes"]
 tags = ["[vault]"]
 summary = "Vault Configuration with Spring Boot"
-title = "Vault Integration"
-date = 2018-05-17T10:25:37-04:00
 +++
 
 # Configuration example using Spring Boot
